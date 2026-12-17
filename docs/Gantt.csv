@@ -1,0 +1,20 @@
+﻿ID;Activitate;Faza;Durata (zile lucratoare);Predecesori;Tip dependenta;Data start;Data sfarsit
+1.1.1;Interviuri cu stakeholderii;1.1 Analiza cerințelor;5;-;-;11.01.2027;15.01.2027
+1.1.2;Analiza soluțiilor existente;1.1 Analiza cerințelor;4;-;-;11.01.2027;14.01.2027
+1.1.3;Specificația cerințelor (SRS);1.1 Analiza cerințelor;5;1.1.1, 1.1.2;FS;18.01.2027;22.01.2027
+1.2.1;Arhitectura sistemului;1.2 Proiectare;5;1.1.3;FS;25.01.2027;29.01.2027
+1.2.2;Proiectarea bazei de date;1.2 Proiectare;4;1.2.1;FS;01.02.2027;04.02.2027
+1.2.3;Design UI/UX (wireframe);1.2 Proiectare;6;1.1.3;FS;25.01.2027;01.02.2027
+1.3.1;Autentificare și roluri;1.3 Implementare;6;1.2.2, 1.2.3;FS;05.02.2027;12.02.2027
+1.3.2;Modul cursuri și lecții;1.3 Implementare;10;1.3.1;FS;15.02.2027;26.02.2027
+1.3.3;Modul teste și evaluare;1.3 Implementare;8;1.3.1;FS;15.02.2027;24.02.2027
+1.3.4;Forum și notificări;1.3 Implementare;5;1.3.2;FS;01.03.2027;05.03.2027
+1.4.1;Testare unitară;1.4 Testare;5;1.3.3, 1.3.4;FS;08.03.2027;12.03.2027
+1.4.2;Testare de integrare;1.4 Testare;5;1.4.1;FS;15.03.2027;19.03.2027
+1.4.3;Testare de acceptanță (UAT);1.4 Testare;4;1.4.2;FS;22.03.2027;25.03.2027
+1.5.1;Configurare server / cloud;1.5 Lansare;3;1.2.1;FS;01.02.2027;03.02.2027
+1.5.2;Deploy în producție;1.5 Lansare;2;1.4.3, 1.5.1;FS;26.03.2027;29.03.2027
+1.5.3;Instruirea utilizatorilor;1.5 Lansare;3;1.5.2;FS;30.03.2027;01.04.2027
+1.6.1;Monitorizare și suport;1.6 Mentenanță;20;1.5.2;FS;30.03.2027;26.04.2027
+1.6.2;Corectare erori;1.6 Mentenanță;15;1.5.3;FS;02.04.2027;22.04.2027
+1.6.3;Actualizări și noi funcții;1.6 Mentenanță;10;1.6.2;FS;23.04.2027;06.05.2027
